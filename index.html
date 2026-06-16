@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Food Ordering System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Online Food Ordering System</h1>
+
+    <h2>Menu Viewer</h2>
+
+    <table>
+        <tr>
+            <th>Item Name</th>
+            <th>Price</th>
+            <th>Availability</th>
+            <th>Action</th>
+        </tr>
+        <tr>
+            <td>Veg Burger</td>
+            <td>₹99</td>
+            <td>Available</td>
+            <td><button>Add to Cart</button></td>
+        </tr>
+        <tr>
+            <td>Pizza</td>
+            <td>₹199</td>
+            <td>Available</td>
+            <td><button>Add to Cart</button></td>
+        </tr>
+        <tr>
+            <td>Pasta</td>
+            <td>₹149</td>
+            <td>Out of Stock</td>
+            <td><button disabled>Add to Cart</button></td>
+        </tr>
+    </table>
+
+    <h2>Cart</h2>
+
+    <table>
+        <tr>
+            <th>Item</th>
+            <th>Quantity</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Veg Burger</td>
+            <td>2</td>
+            <td>₹198</td>
+        </tr>
+    </table>
+
+    <p><strong>Total Amount:</strong> ₹198</p>
+
+    <button>Place Order</button>
+
+    <h2>Delivery Management</h2>
+
+    <form>
+        <label>Order ID:</label>
+        <input type="text" value="ORD101"><br><br>
+
+        <label>Customer Name:</label>
+        <input type="text"><br><br>
+
+        <label>Delivery Address:</label><br>
+        <textarea rows="4" cols="40"></textarea><br><br>
+
+        <label>Order Status:</label>
+        <select>
+            <option>Pending</option>
+            <option>Preparing</option>
+            <option>Out for Delivery</option>
+            <option>Delivered</option>
+        </select><br><br>
+
+        <input type="submit" value="Update Status">
+    </form>
+
+    <h2>Vendor Item Management</h2>
+
+    <form>
+        <label>Item Name:</label>
+        <input type="text"><br><br>
+
+        <label>Price:</label>
+        <input type="number"><br><br>
+
+        <label>Availability:</label>
+        <select>
+            <option>Available</option>
+            <option>Out of Stock</option>
+        </select><br><br>
+
+        <input type="submit" value="Add Item">
+    </form>
+
+</body>
+</html>
